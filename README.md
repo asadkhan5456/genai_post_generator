@@ -1,5 +1,9 @@
 # GenAI Post Generator – Health Domain
 
+> **Note:** This is an older learning project and is no longer maintained. The repository is archived (read-only).
+>
+> The placeholder test (`assert True`) was removed; there is no test suite.
+
 *A comprehensive solution that generates health-related posts using a fine-tuned GPT-2 model, containerized with Docker, and automated via CI/CD.*
 
 ---
